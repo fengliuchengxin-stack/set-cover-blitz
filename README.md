@@ -18,3 +18,11 @@ Reads a batch of set cover instances from standard input and prints, for each in
 ```sh
 python3 main.py < sample.txt
 ```
+
+## make.fun
+
+Entry for the [Set Cover Blitz bounty on make.fun](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499).
+
+![make.fun competition](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499.svg)
+![live rank](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/fengliuchengxin-stack/set-cover-blitz/rank.svg)
+![live reward](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/fengliuchengxin-stack/set-cover-blitz/reward.svg)
